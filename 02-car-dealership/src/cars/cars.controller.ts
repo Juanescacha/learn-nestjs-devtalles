@@ -8,7 +8,7 @@ import {
   Patch,
   Post,
 } from '@nestjs/common';
-import type { CarsService } from './cars.service';
+import { CarsService } from './cars.service';
 import type { CreateCarDto, UpdateCarDto } from './interfaces/dto';
 
 @Controller('cars')
